@@ -1,0 +1,62 @@
+<!-- contact.html : Contact Form Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Page Settings -->
+    <meta charset="UTF-8">
+    <title>Student Portfolio - Contact</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and Navigation Bar -->
+    <header>
+        <div class="navbar">
+            <div class="logo">Nishant Kumar</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p>If you want to send me a message, please fill this simple contact form.</p>
+
+        <!-- Contact Form -->
+        <!-- For now, form will not actually send email (no backend) -->
+        <form class="contact-form">
+            <!-- Name Field -->
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <!-- Email Field -->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <!-- Subject Field -->
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+
+            <!-- Message Field -->
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; Nishant Kumar. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
